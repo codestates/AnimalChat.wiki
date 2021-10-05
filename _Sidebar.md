@@ -5,7 +5,7 @@
   * Requirements
   * DB schema
   * Prototype
-  * Wireframe
+  * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * UI Design
   * Final App View
   * API
