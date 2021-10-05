@@ -1,5 +1,4 @@
-* 홈
-* 팀
+* [홈](https://github.com/codestates/AnimalButler/wiki)
   * Worklog
   * Team Rule
 * 기획
