@@ -27,7 +27,7 @@
 <div markdown="1">       
 
 * position: Front-End
-* github ID: 
+* github ID: emily-hong
 
 </div>
 </details>
