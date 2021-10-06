@@ -2,8 +2,7 @@
 ## URL
 https://app.gitbook.com/@animalbutler/s/animalchat/
 
-## Images
-### POST
+## POST
 <img src="https://i.imgur.com/TRSUlI6.jpg" alt="animal-chat-api-documentation10241024_2.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/hKb0Dob.jpg" alt="animal-chat-api-documentation10241024_3.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/rkeXHAv.jpg" alt="animal-chat-api-documentation10241024_4.jpg" width="30%" height="30%"/>
@@ -21,7 +20,7 @@ https://app.gitbook.com/@animalbutler/s/animalchat/
 <img src="https://i.imgur.com/aR1rJVc.jpg" alt="animal-chat-api-documentation10241024_16.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/87LXOHB.jpg" alt="animal-chat-api-documentation10241024_17.jpg" width="30%" height="30%"/>
 
-### GET
+## GET
 <img src="https://i.imgur.com/vqdRgWL.jpg" alt="animal-chat-api-documentation10241024_18.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/s2enwBT.jpg" alt="animal-chat-api-documentation10241024_19.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/jvp6s1F.jpg" alt="animal-chat-api-documentation10241024_20.jpg" width="30%" height="30%"/>
@@ -29,7 +28,7 @@ https://app.gitbook.com/@animalbutler/s/animalchat/
 <img src="https://i.imgur.com/sceAwEf.jpg" alt="animal-chat-api-documentation10241024_22.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/RnjNQXY.jpg" alt="animal-chat-api-documentation10241024_23.jpg" width="30%" height="30%"/>
 
-### DELETE
+## DELETE
 <img src="https://i.imgur.com/2tOPslN.jpg" alt="animal-chat-api-documentation10241024_24.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/C9kF8BC.jpg" alt="animal-chat-api-documentation10241024_25.jpg" width="30%" height="30%"/>
 <img src="https://i.imgur.com/QMNA2Qk.jpg" alt="animal-chat-api-documentation10241024_26.jpg" width="30%" height="30%"/>
