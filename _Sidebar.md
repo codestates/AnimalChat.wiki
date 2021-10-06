@@ -3,7 +3,7 @@
   * [Team Rule](https://github.com/codestates/AnimalButler/wiki/Team)
 * 기획
   * Requirements
-  * DB schema
+  * [DB schema](https://github.com/codestates/AnimalButler/wiki/DB-Schema)
   * Prototype
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * UI Design
