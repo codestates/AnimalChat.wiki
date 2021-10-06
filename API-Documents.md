@@ -1,5 +1,5 @@
 # API Document
-## URL
+## Gitbook
 https://app.gitbook.com/@animalbutler/s/animalchat/
 
 ## POST
