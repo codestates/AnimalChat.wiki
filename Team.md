@@ -7,6 +7,7 @@
 * position: Front-End
 * github ID: kingshuny 
 * stack: React
+* Contributions
 
 </div>
 </details>
@@ -19,6 +20,8 @@
 * position: Front-End
 * github ID: oldiepuppie
 * stack: React
+* Contributions
+
 
 </div>
 </details>
@@ -31,6 +34,7 @@
 * position: Front-End
 * github ID: emily-hong
 * stack: React
+* Contributions
 
 </div>
 </details>
@@ -43,6 +47,7 @@
 * position: Back-End
 * github ID: xuanhee16
 * stack: mysql
+* Contributions
 
 </div>
 </details>
