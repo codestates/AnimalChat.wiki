@@ -12,7 +12,7 @@
 
 ![mdboard](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FdJoaKk%2FbtrgOusq7X7%2FgZVNvUiSdXb3UD1y8kyL7k%2Fimg.png)
 
-![readboard](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fc6PtDq%2FbtrgWaeYgiE%2FnkVXgoumijytEuuFREFLTk%2Fimg.png)
+![readboard](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fcx6k8i%2FbtrgVRAeqxk%2FuDJG9kfpcCUPlgww1Q4Z8k%2Fimg.png)
 
 ![mypage](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcUNfAA%2FbtrgYl7U9lB%2FfAk6ATR52HImExEwodbtq0%2Fimg.png)
 
