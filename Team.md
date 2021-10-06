@@ -5,7 +5,8 @@
 <div markdown="1">       
 
 * position: Front-End
-* github ID: kingshuny
+* github ID: kingshuny 
+* stack: React
 
 </div>
 </details>
@@ -17,6 +18,7 @@
 
 * position: Front-End
 * github ID: oldiepuppie
+* stack: React
 
 </div>
 </details>
@@ -28,6 +30,7 @@
 
 * position: Front-End
 * github ID: emily-hong
+* stack: React
 
 </div>
 </details>
@@ -39,6 +42,7 @@
 
 * position: Back-End
 * github ID: xuanhee16
+* stack: mysql
 
 </div>
 </details>
