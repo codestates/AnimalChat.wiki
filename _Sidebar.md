@@ -2,7 +2,7 @@
   * Worklog
   * [Team Rule](https://github.com/codestates/AnimalButler/wiki/Team)
 * 기획
-  * Requirements
+  * [Requirements](https://github.com/codestates/AnimalChat/wiki/Requirements)
   * [DB schema](https://github.com/codestates/AnimalButler/wiki/DB-Schema)
   * Prototype
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
