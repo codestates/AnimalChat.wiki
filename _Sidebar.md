@@ -8,6 +8,6 @@
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * UI Design
   * Final App View
-  * API
+  * [API](https://github.com/codestates/AnimalChat/wiki/API-Document)
   * FlowChart
 * 기술 레퍼런스
