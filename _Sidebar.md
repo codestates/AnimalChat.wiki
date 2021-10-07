@@ -9,5 +9,5 @@
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * UI Design
   * Final App View
-  * FlowChart
+  * [Flow Chart](https://github.com/codestates/AnimalChat/wiki/Flow-Chart)
 * 기술 레퍼런스
