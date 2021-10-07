@@ -1,5 +1,4 @@
-* 홈
-  * [Introduction](https://github.com/codestates/AnimalButler/wiki)
+* [홈](https://github.com/codestates/AnimalButler/wiki)
   * [Worklog](https://github.com/codestates/AnimalChat/wiki/Team#worklog)
   * [Team Rule](https://github.com/codestates/AnimalButler/wiki/Team)
 * 기획
