@@ -142,7 +142,7 @@ ex) 소셜 로그인 기능 추가.
 - 예시 ClientSide
 
 ## node & npm 버전 통일
-- node v14.18.0
-- npm v6.14.15
+- node v16.11.0
+- npm v8.0.0
 
 
