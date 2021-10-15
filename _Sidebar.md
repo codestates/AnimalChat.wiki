@@ -8,4 +8,3 @@
   * [API](https://github.com/codestates/AnimalChat/wiki/API-Document)
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * [Flow Chart](https://github.com/codestates/AnimalChat/wiki/Flow-Chart)
-* 기술 레퍼런스
