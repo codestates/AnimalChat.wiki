@@ -7,7 +7,5 @@
   * [DB schema](https://github.com/codestates/AnimalButler/wiki/DB-Schema)
   * [API](https://github.com/codestates/AnimalChat/wiki/API-Document)
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
-  * UI Design
-  * Final App View
   * [Flow Chart](https://github.com/codestates/AnimalChat/wiki/Flow-Chart)
 * 기술 레퍼런스
