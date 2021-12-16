@@ -34,6 +34,7 @@
 </div>
 </details>
 
+<details>
 <summary>반려동물별 게시판 선택</summary>
 <div markdown="1">       
 
