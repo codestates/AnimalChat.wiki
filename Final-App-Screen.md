@@ -1,1 +1,113 @@
 # App View
+<details>
+<summary>회원가입</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>로그인</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>비회원 로그인</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>로그아웃</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>게시물 조회</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<summary>반려동물별 게시판 선택</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>게시물 작성</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>게시물 수정</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>게시물 삭제</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>댓글 작성</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>댓글 삭제</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>프로필 사진 등록, 변경</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>반려동물 정보 추가</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>반려동물 정보 삭제</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>비밀번호 수정</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary>회원 탈퇴</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
