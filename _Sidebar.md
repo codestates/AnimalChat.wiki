@@ -7,6 +7,6 @@
   * [Prototype](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * [UI Design]
-  * [Final App View]
+  * [Final App View](https://github.com/codestates/AnimalChat/wiki/Final-App-Screen#app-view)
   * [API](https://github.com/codestates/AnimalChat/wiki/API-Document)
   * [Flow Chart](https://github.com/codestates/AnimalChat/wiki/Flow-Chart)
