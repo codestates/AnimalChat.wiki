@@ -10,6 +10,6 @@
 - 마이페이지에 반려동물의 이름과 출생을 기록 및 저장하여 조회가능
 
 ### _****"특별한 동물과 특별한 사람들끼리 특별한 정보와 사랑을 공유하는곳!"****_
-********<p align="center">AnimalChat❤</p>********
+<p align="center"><img src="https://user-images.githubusercontent.com/79859412/146496382-3a76dc60-6575-4df3-ad1e-72e841d5424e.gif" ><img src="https://user-images.githubusercontent.com/79859412/146344010-a82455d4-8484-44ea-b74d-a1163c7a3621.png" width="65" height=65"></p>
 
 
