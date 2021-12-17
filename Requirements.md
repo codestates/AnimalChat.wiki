@@ -1,5 +1,3 @@
-# 프로젝트 요구사항
-
 ## Bare minimum requirements
 - 로그인 기능(로그인, 회원가입, 로그아웃)
 
