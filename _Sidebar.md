@@ -1,6 +1,6 @@
 * [홈](https://github.com/codestates/AnimalButler/wiki)
   * [Worklog](https://github.com/codestates/AnimalChat/wiki/Team#worklog)
-  * [Team Rule](https://github.com/codestates/AnimalButler/wiki/Team)
+  * [Team Rule](https://github.com/codestates/AnimalChat/wiki/%F0%9F%9B%A0)
 * 기획
   * [Requirements](https://github.com/codestates/AnimalChat/wiki/Requirements)
   * [DB schema](https://github.com/codestates/AnimalButler/wiki/DB-Schema)
