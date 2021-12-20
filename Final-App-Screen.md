@@ -77,6 +77,13 @@
 </details>
 
 <details>
+<summary>댓글 좋아요</summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
 <summary>댓글 삭제</summary>
 <div markdown="1">       
 
