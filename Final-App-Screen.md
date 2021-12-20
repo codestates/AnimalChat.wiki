@@ -95,7 +95,7 @@
 ![프로필사진등록변경](https://user-images.githubusercontent.com/79859412/146726431-ea5bd333-e8db-4432-9866-171df1e014b2.gif)
 </div>
 </details>
----------------------------끝나면 지워주세요-------------------------------
+
 <details>
 <summary>반려동물 정보 추가</summary>
 <div markdown="1">       
