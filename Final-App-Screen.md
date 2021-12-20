@@ -36,6 +36,7 @@
 <summary>게시물 조회</summary>
 <div markdown="1">       
 
+![readpost](https://blog.kakaocdn.net/dn/0OWnE/btroqTcreeO/82ddJPIUReKERmJmLVzrq0/img.gif)
 </div>
 </details>
 
