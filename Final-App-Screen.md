@@ -113,8 +113,9 @@
 
 <details>
 <summary>비밀번호 수정</summary>
-<div markdown="1">       
-
+<div markdown="1">  
+     
+![비밀번호수정](https://user-images.githubusercontent.com/79859412/146727503-90277ec9-b0c2-402d-9f9e-fa25f386f5aa.gif)
 </div>
 </details>
 
