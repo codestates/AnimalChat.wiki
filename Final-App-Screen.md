@@ -108,6 +108,7 @@
 <summary>반려동물 정보 삭제</summary>
 <div markdown="1">       
 
+![removeanimal](https://blog.kakaocdn.net/dn/609JU/btromQULvMo/q2xdVjNm8ddqjxDDReW7A1/img.gif)
 </div>
 </details>
 
