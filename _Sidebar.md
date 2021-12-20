@@ -5,8 +5,7 @@
 * 기획
   * [Requirements](https://github.com/codestates/AnimalChat/wiki/Requirements)
   * [DB schema](https://github.com/codestates/AnimalButler/wiki/DB-Schema)
-  * [Prototype](https://github.com/codestates/AnimalButler/wiki/Wireframe)
-  * [Wireframe](https://github.com/codestates/AnimalButler/wiki/Wireframe)
+  * [Wireframe/Prototype](https://github.com/codestates/AnimalButler/wiki/Wireframe)
   * [UI Design](https://github.com/codestates/AnimalChat/wiki/UI-Design)
   * [Final App View](https://github.com/codestates/AnimalChat/wiki/Final-App-Screen#app-view)
   * [API](https://github.com/codestates/AnimalChat/wiki/API-Document)
