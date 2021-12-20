@@ -59,7 +59,14 @@
 * github ID: oldiepuppie
 * stack: React
 * Contributions
-
+  * 모든 페이지의 CSS 검토, 수정
+  * 컴포넌트 UI 구현(마크업, CSS)
+    * 헤더
+    * 네비게이션
+    * 동물 정보 카드(AnimalInfo)
+    * 게시물 읽기 섹션
+    * MyPageSection
+    * PwdSection
 
 </div>
 </details>
