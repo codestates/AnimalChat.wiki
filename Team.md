@@ -56,7 +56,7 @@
 <div markdown="1">       
 
 * position: Front-End
-* github ID: oldiepuppie
+* github ID: [oldiepuppie](https://github.com/oldiepuppie)
 * stack: React
 * Contributions
   * 모든 페이지의 CSS 검토, 수정
