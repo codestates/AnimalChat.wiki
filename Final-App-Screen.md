@@ -47,7 +47,7 @@
 ![selectpost](https://blog.kakaocdn.net/dn/b3VsQ4/btrokqPRacG/DtKQFMN3M1nxhPv0oxZGJk/img.gif)
 </div>
 </details>
----------------------------끝나면 지워주세요-------------------------------
+
 <details>
 <summary>게시물 작성</summary>
 <div markdown="1">       
