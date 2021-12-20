@@ -28,6 +28,7 @@
 <summary>로그아웃</summary>
 <div markdown="1">       
 
+![logout](https://blog.kakaocdn.net/dn/ENwzl/btrorChbZWN/U55DlOQvkHAEQTF2b2xe8k/img.gif)
 </div>
 </details>
 
