@@ -20,6 +20,7 @@
 <summary>비회원 로그인</summary>
 <div markdown="1">       
 
+![nonmembership](https://blog.kakaocdn.net/dn/eAXPgW/btrorBvNGOa/NrEmaWYVnak5AZOE9LKOGk/img.gif)
 </div>
 </details>
 
