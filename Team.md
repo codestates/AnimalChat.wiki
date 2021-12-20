@@ -40,13 +40,13 @@
 
 * position: Front-End
 * github ID: [emily-hong](https://github.com/emily-hong)
-* stack: React
+* stack: HTML, CSS, Styled-Components, Javascript, React, Node.js, Express, MySQL, Sequelize
 * Contributions
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
+  * 회원가입 유효성검사
+  * 게시물 읽기, 수정 기능
+  * 게시물 댓글쓰기, 삭제 기능
+  * 마이페이지 반려동물추가 기능
+  * 기존 페이지 레이아웃, css 수정 및 반응형 페이지 추가
 
 </div>
 </details>
