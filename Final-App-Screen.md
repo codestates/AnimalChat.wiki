@@ -81,6 +81,14 @@
 </details>
 
 <details>
+<summary>댓글 좋아요</summary>
+<div markdown="1">       
+
+![댓글좋아요](https://user-images.githubusercontent.com/79859412/146728811-de147ee0-bedc-40fd-99ce-be42dfeed6e3.gif)
+</div>
+</details>
+
+<details>
 <summary>댓글 삭제</summary>
 <div markdown="1">
 
