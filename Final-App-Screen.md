@@ -44,6 +44,7 @@
 <summary>반려동물별 게시판 선택</summary>
 <div markdown="1">       
 
+![selectpost](https://blog.kakaocdn.net/dn/b3VsQ4/btrokqPRacG/DtKQFMN3M1nxhPv0oxZGJk/img.gif)
 </div>
 </details>
 ---------------------------끝나면 지워주세요-------------------------------
