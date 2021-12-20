@@ -16,21 +16,6 @@
 </div>
 </details>
 
-
-<details>
-<summary>이상아</summary>
-<div markdown="1">       
-
-* position: Front-End
-* github ID: oldiepuppie
-* stack: React
-* Contributions
-
-
-</div>
-</details>
-
-
 <details>
 <summary>홍현정</summary>
 <div markdown="1">       
@@ -63,6 +48,19 @@
   * 비밀번호 수정페이지 유효성 검사, 로그아웃, 회원탈퇴 기능 구현
   * 포스트 수정 및 삭제 기능, 반응형 레이아웃, 버튼 CSS  
  
+
+</div>
+</details>
+
+<details>
+<summary>이상아</summary>
+<div markdown="1">       
+
+* position: Front-End
+* github ID: oldiepuppie
+* stack: React
+* Contributions
+
 
 </div>
 </details>
