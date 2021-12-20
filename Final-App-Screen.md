@@ -121,5 +121,6 @@
 <summary>회원 탈퇴</summary>
 <div markdown="1">       
 
+![회원탈퇴](https://user-images.githubusercontent.com/79859412/146726975-50242da6-edf5-4916-b075-9bbe9f7c7327.gif)
 </div>
 </details>
