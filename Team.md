@@ -15,6 +15,7 @@
   * MySQL, Sequelize 활용 회원가입시 사용자 정보 DB저장 구현
 </div>
 </details>
+
 <details>
 <summary>오선화</summary>
 <div markdown="1">       
@@ -32,6 +33,7 @@
 
 </div>
 </details>
+
 <details>
 <summary>홍현정</summary>
 <div markdown="1">       
@@ -48,9 +50,6 @@
 
 </div>
 </details>
-
-
-
 
 <details>
 <summary>이상아</summary>
