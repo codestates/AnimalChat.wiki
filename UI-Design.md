@@ -1,10 +1,13 @@
-첫페이지, 회원가입, 로그인, 메인페이지, 글읽기화면, 글쓰기, 글수정, 마이페이지, 동물추가하기, 비밀번호수정, 회원탈퇴
+첫페이지, 회원가입, 로그인, 메인페이지, 동물별페이지, 글읽기화면, 글쓰기, 글수정, 마이페이지, 동물추가하기, 비밀번호수정, 회원탈퇴
 ![첫페이지](https://user-images.githubusercontent.com/72483407/146717866-a4113901-807c-48db-a1e3-25cd3939edf0.png)
 ![회원가입](https://user-images.githubusercontent.com/72483407/146717738-b794ec21-86b7-4dc5-afd3-d8fedd1ee7b6.png)
 ![로그인](https://user-images.githubusercontent.com/72483407/146721477-1e4d720c-058e-4fc1-865c-17d87a3938e0.png)
 ![메인페이지-빈화면](https://user-images.githubusercontent.com/72483407/146721478-0912c9b7-b1ee-46a9-8d19-a91a4159aafd.png)
 ![메인페이지-전체](https://user-images.githubusercontent.com/72483407/146721468-964bf2e4-5b66-41d5-b6cc-9ce79bd0da59.png)
-
-![글수정](https://user-images.githubusercontent.com/72483407/146722590-6ac205db-cbc7-4a99-bdb3-a43114cd37e3.png)
-![글쓰기](https://user-images.githubusercontent.com/72483407/146722598-5934e693-ec19-4395-8d4c-6ec27625f5dd.png)
-![마이페이지](https://user-images.githubusercontent.com/72483407/146723101-7da2df8b-2258-4e52-9cbf-11dfdfbb26d8.png)
+![동물별페이지](https://user-images.githubusercontent.com/72483407/146725177-ca2ebbfa-d248-4d7a-bce0-42e43b549e4a.png)
+![글쓰기](https://user-images.githubusercontent.com/72483407/146725222-3b2b417e-cdd3-4d58-acc6-16c1851dca2d.png)
+![글수정](https://user-images.githubusercontent.com/72483407/146725233-724039df-0b5a-41f3-8d31-fdf629a98b19.png)
+![마이페이지](https://user-images.githubusercontent.com/72483407/146725313-819d1ae5-740d-4c63-b1f2-64eeb1ab4f85.png)
+![동물추가](https://user-images.githubusercontent.com/72483407/146725249-7ed992e2-5d03-4b94-a66b-67fdeb1fde32.png)
+![비밀번호수정](https://user-images.githubusercontent.com/72483407/146725356-86a86701-8735-4146-898f-02337c3096f5.png)
+![회원탈퇴](https://user-images.githubusercontent.com/72483407/146725381-4fbf7126-20d6-48c1-ac34-3c8a1965f93f.png)
