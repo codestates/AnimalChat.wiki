@@ -52,6 +52,7 @@
 <summary>게시물 작성</summary>
 <div markdown="1">       
 
+![글작성](https://user-images.githubusercontent.com/79859412/146723364-6f5de803-f9aa-4219-b9f3-7961c6ef2570.gif)
 </div>
 </details>
 
@@ -59,13 +60,15 @@
 <summary>게시물 수정</summary>
 <div markdown="1">       
 
+![글수정](https://user-images.githubusercontent.com/79859412/146725470-e1593c19-150c-4b86-b051-495991bbd729.gif)
 </div>
 </details>
 
 <details>
 <summary>게시물 삭제</summary>
-<div markdown="1">       
-
+<div markdown="1">    
+   
+![글삭제](https://user-images.githubusercontent.com/79859412/146725641-32836e3e-29f4-4961-a58c-6c45e59c5c57.gif)
 </div>
 </details>
 
@@ -73,27 +76,23 @@
 <summary>댓글 작성</summary>
 <div markdown="1">       
 
-</div>
-</details>
-
-<details>
-<summary>댓글 좋아요</summary>
-<div markdown="1">       
-
+![댓글작성](https://user-images.githubusercontent.com/79859412/146725861-2c8e527f-3115-4906-95f9-5728be8421da.gif)
 </div>
 </details>
 
 <details>
 <summary>댓글 삭제</summary>
-<div markdown="1">       
+<div markdown="1">
 
+![댓글삭제](https://user-images.githubusercontent.com/79859412/146726121-2f0e9a1e-9d2b-490c-97d1-ba41c3ba6e06.gif)
 </div>
 </details>
 
 <details>
 <summary>프로필 사진 등록, 변경</summary>
-<div markdown="1">       
-
+<div markdown="1">  
+     
+![프로필사진등록변경](https://user-images.githubusercontent.com/79859412/146726431-ea5bd333-e8db-4432-9866-171df1e014b2.gif)
 </div>
 </details>
 ---------------------------끝나면 지워주세요-------------------------------
