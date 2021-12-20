@@ -100,6 +100,7 @@
 <summary>반려동물 정보 추가</summary>
 <div markdown="1">       
 
+![addanimal](https://blog.kakaocdn.net/dn/cAOIz7/btror1nyv2L/HmR02kwD6977GsJ95Lvg71/img.gif)
 </div>
 </details>
 
