@@ -55,13 +55,14 @@
 
 * position: Back-End
 * github ID: [xuanhee16](https://github.com/xuanhee16)
-* stack: mysql
+* stack: Javascript, Node.js, Express, MySQL, Sequelize, React, HTML, CSS, Styled-Components
 * Contributions
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
-  * 글쓰는곳
+  * DB 스키마 작성, 관계설정 및 like 데이터 칼럼 추가, 변경 
+  * Crypto를 이용한 비밀번호 암호화 및 복호화  
+  * 비밀번호 수정페이지 유효성 검사
+  * 댓글 좋아요 CRUD 기능 구현
+  * 포스트 수정 및 삭제 기능, 반응형 레이아웃, 버튼 CSS  
+ 
 
 </div>
 </details>
