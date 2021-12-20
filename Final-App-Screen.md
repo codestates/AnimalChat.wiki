@@ -1,8 +1,10 @@
 # App View
+
 <details>
 <summary>회원가입</summary>
-<div markdown="1">       
-
+<div markdown="1">  
+ 
+![signup](https://blog.kakaocdn.net/dn/vIxS4/btroqSLiRx6/0RAeNj21MWKKDHqzBoFxqK/img.gif)
 </div>
 </details>
 
