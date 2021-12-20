@@ -5,6 +5,7 @@
 ![메인페이지-빈화면](https://user-images.githubusercontent.com/72483407/146721478-0912c9b7-b1ee-46a9-8d19-a91a4159aafd.png)
 ![메인페이지-전체](https://user-images.githubusercontent.com/72483407/146721468-964bf2e4-5b66-41d5-b6cc-9ce79bd0da59.png)
 ![동물별페이지](https://user-images.githubusercontent.com/72483407/146725177-ca2ebbfa-d248-4d7a-bce0-42e43b549e4a.png)
+![글읽기](https://user-images.githubusercontent.com/72483407/146726874-8364f3a1-1724-496a-841f-74a0ce39b476.png)
 ![글쓰기](https://user-images.githubusercontent.com/72483407/146725222-3b2b417e-cdd3-4d58-acc6-16c1851dca2d.png)
 ![글수정](https://user-images.githubusercontent.com/72483407/146725233-724039df-0b5a-41f3-8d31-fdf629a98b19.png)
 ![마이페이지](https://user-images.githubusercontent.com/72483407/146725313-819d1ae5-740d-4c63-b1f2-64eeb1ab4f85.png)
